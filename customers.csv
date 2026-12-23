@@ -1,0 +1,11 @@
+Customer_ID,Customer,Segment,Region_ID
+CUS-01,Apex Technologies,Enterprise,REG-N
+CUS-02,BlueWave Retail,Corporate,REG-S
+CUS-03,Crestline Logistics,Enterprise,REG-E
+CUS-04,Delta Financial,Enterprise,REG-W
+CUS-05,Evergreen Health,Corporate,REG-N
+CUS-06,Fusion Dynamics,SMB,REG-W
+CUS-07,GlobalMart Stores,Enterprise,REG-S
+CUS-08,Horizon Media,SMB,REG-E
+CUS-09,Innovate Labs,Corporate,REG-N
+CUS-10,Jupiter Ventures,Enterprise,REG-W

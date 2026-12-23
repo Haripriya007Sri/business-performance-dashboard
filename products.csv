@@ -1,0 +1,9 @@
+Product_ID,Product,Category,Unit_Price,Unit_Cost
+PRD-01,Enterprise Laptop 15,Technology,1200.0,840.0
+PRD-02,4K UltraWide Monitor,Technology,450.0,310.0
+PRD-03,Executive Standing Desk,Furniture,520.0,340.0
+PRD-04,Ergonomic Mesh Chair,Furniture,310.0,195.0
+PRD-05,Cloud Dock Pro,Accessories,110.0,62.0
+PRD-06,Wireless ANC Headset,Accessories,180.0,105.0
+PRD-07,Smart Laser Printer,Technology,280.0,190.0
+PRD-08,Conference Whiteboard,Office Supplies,140.0,85.0

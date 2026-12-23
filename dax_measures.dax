@@ -1,0 +1,33 @@
+// ============================================================================
+// Project 6: Business Performance Dashboard - DAX Measures
+// Create a dedicated '_Measures' table in Power BI Desktop and add these:
+// ============================================================================
+
+Total Sales = SUM(Orders[Sales])
+
+Total Revenue = SUM(Orders[Revenue])
+
+Total Cost = SUM(Orders[Cost])
+
+Total Profit = SUM(Orders[Profit])
+
+Total Orders = DISTINCTCOUNT(Orders[Order_ID])
+
+Total Units Sold = SUM(Orders[Quantity])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+
+Profit Margin = DIVIDE([Total Profit], [Total Revenue], 0)
+
+Previous Month Revenue =
+CALCULATE(
+    [Total Revenue],
+    DATEADD('Calendar'[Date], -1, MONTH)
+)
+
+MoM Revenue Growth % =
+DIVIDE(
+    [Total Revenue] - [Previous Month Revenue],
+    [Previous Month Revenue],
+    0
+)
